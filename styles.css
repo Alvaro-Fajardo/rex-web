@@ -164,7 +164,7 @@ section{padding:76px 0}
   background:#cccccc;border:1px solid #bdbdbd;border-left:4px solid var(--orange);
   border-radius:10px;padding:22px 22px 20px;
 }
-.var h4{color:var(--orange);font-size:1.02rem;margin:0 0 6px}
+.var h4{color:var(--orange);font-size:calc(1.02rem + 2px);margin:0 0 6px}
 .var p{margin:0;font-size:15px;color:var(--ink-soft)}
 .var .unit{
   display:inline-block;margin-top:12px;font-size:12px;letter-spacing:.6px;
