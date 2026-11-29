@@ -35,7 +35,7 @@
     <div class="section-head">
       <p class="eyebrow">Descripción</p>
       <h1>Cómo calcula REX</h1>
-      <p class="lead">Un disparo de precisión depende de nueve factores que actúan a la vez. REX los toma todos en cuenta y los resuelve juntos, para que la solución de tiro corresponda a tu arma, tu munición y el ambiente del momento.</p>
+      <p class="lead">Un disparo de precisión depende de dieciséis factores que actúan a la vez. REX los toma todos en cuenta y los resuelve juntos, para que la solución de tiro corresponda a tu arma, tu munición y el ambiente del momento.</p>
     </div>
 
     <div class="vars">
@@ -92,6 +92,48 @@
         <h4>Altitud</h4>
         <p>Al ganar altura baja la presión atmosférica y el aire frena menos al proyectil. Una solución calculada a nivel del mar no sirve en montaña, y REX lo corrige.</p>
         <span class="unit">m · ft</span>
+      </article>
+
+      <article class="var">
+        <h4>Calibre</h4>
+        <p>El diámetro del proyectil, con su peso, define la densidad seccional: cuánta masa lleva cada milímetro cuadrado de sección. Es la base de la que cuelgan la energía y la resistencia al aire.</p>
+        <span class="unit">mm · pulgadas</span>
+      </article>
+
+      <article class="var">
+        <h4>Peso del proyectil</h4>
+        <p>La masa que viaja. A igual velocidad, una punta más pesada conserva mejor la energía a distancia, pero cae más y exige más corrección en altura.</p>
+        <span class="unit">grains · g</span>
+      </article>
+
+      <article class="var">
+        <h4>Presión ambiente</h4>
+        <p>La presión atmosférica del lugar del disparo, junto a la temperatura y la humedad, fija la densidad del aire con la que se calcula la resistencia.</p>
+        <span class="unit">hPa · inHg</span>
+      </article>
+
+      <article class="var">
+        <h4>Altura del visor</h4>
+        <p>La distancia entre el eje del visor y el ánima del cañón. Define el ángulo de la línea de mira y, por tanto, dónde corta la trayectoria en el primer tramo.</p>
+        <span class="unit">mm · pulgadas</span>
+      </article>
+
+      <article class="var">
+        <h4>Valor del clic</h4>
+        <p>Cuánto mueve un clic la torreta de elevación o deriva. Permite convertir la corrección calculada en clics exactos para tu visor.</p>
+        <span class="unit">mil · MOA</span>
+      </article>
+
+      <article class="var">
+        <h4>Modelo de arrastre</h4>
+        <p>La curva de referencia con la que se interpreta el coeficiente balístico: G1, G7 y las demás. Elegir la correcta cambia la solución a larga distancia.</p>
+        <span class="unit">G1 · G7 · G8</span>
+      </article>
+
+      <article class="var">
+        <h4>Puesta a cero</h4>
+        <p>La distancia a la que el arma está centrada. Es el origen de todo: cada corrección se mide a partir de ese punto.</p>
+        <span class="unit">m · yd</span>
       </article>
 
     </div>
