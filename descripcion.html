@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Descripción — Calculadora Balística REX</title>
+<meta name="description" content="Las nueve variables que calcula la Calculadora Balística REX: caída del proyectil, velocidad en boca, spin, humedad, viento, temperatura, coeficiente balístico, largo de cañón y altitud.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <nav class="nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">REX</span>
+        <span class="brand-text">Balística de precisión<small>Calculadora Balística REX</small></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="descripcion.html" class="active">Descripción</a></li>
+        <li><a href="pantallas.html">Pantallas</a></li>
+        <li><a href="descarga.html">Descarga</a></li>
+        <li><a href="faq.html">Preguntas frecuentes</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+      <a class="btn btn-sm nav-cta" href="descarga.html">Abrir la app</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    </nav>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Descripción</p>
+      <h1>Cómo calcula REX</h1>
+      <p class="lead">Un disparo de precisión depende de nueve factores que actúan a la vez. REX los toma todos en cuenta y los resuelve juntos, para que la solución de tiro corresponda a tu arma, tu munición y el ambiente del momento.</p>
+    </div>
+
+    <div class="vars">
+
+      <article class="var">
+        <h4>Caída del proyectil</h4>
+        <p>La trayectoria del proyectil comparada con la línea de mira. REX calcula la caída acumulada a cada distancia para que sepas cuánto tienes que corregir en altura, sin tablas intermedias.</p>
+        <span class="unit">Trayectoria</span>
+      </article>
+
+      <article class="var">
+        <h4>Velocidad en boca</h4>
+        <p>El punto de partida de todo el cálculo. Determina el tiempo de vuelo, la caída y la sensibilidad al viento, así que se toma como dato de entrada y no como una constante de catálogo.</p>
+        <span class="unit">m/s · fps</span>
+      </article>
+
+      <article class="var">
+        <h4>Spin del proyectil</h4>
+        <p>La rotación que le da el estriado del cañón y que estabiliza el proyectil en vuelo. REX lo contempla para que la trayectoria calculada sea la de un proyectil estabilizado y predecible.</p>
+        <span class="unit">Estabilización</span>
+      </article>
+
+      <article class="var">
+        <h4>Humedad</h4>
+        <p>El vapor de agua cambia la densidad del aire y, con ella, la resistencia que frena el proyectil. Se calcula con la humedad real del día, no con un aire seco de laboratorio.</p>
+        <span class="unit">% HR</span>
+      </article>
+
+      <article class="var">
+        <h4>Viento</h4>
+        <p>La causa principal de desviación lateral. REX tiene en cuenta la intensidad y la dirección del viento en tu posición para darte la corrección horizontal correspondiente.</p>
+        <span class="unit">m/s · dirección</span>
+      </article>
+
+      <article class="var">
+        <h4>Temperatura</h4>
+        <p>Afecta por partida doble: a la velocidad de combustión de la pólvora y a la densidad del aire. Un cambio de temperatura en el campo de tiro se traduce en un cambio real de impacto.</p>
+        <span class="unit">°C</span>
+      </article>
+
+      <article class="var">
+        <h4>Coeficiente balístico</h4>
+        <p>La medida de la eficiencia aerodinámica del proyectil: cómo conserva su velocidad frente al aire. Es el dato que separa una punta que mantiene energía a distancia de una que la pierde.</p>
+        <span class="unit">BC</span>
+      </article>
+
+      <article class="var">
+        <h4>Largo de cañón</h4>
+        <p>El cañón determina cuánto tiempo actúan los gases sobre el proyectil y, por tanto, la velocidad de salida. REX lo vincula al cálculo para que el resultado sea el de tu arma concreta.</p>
+        <span class="unit">pulgadas · mm</span>
+      </article>
+
+      <article class="var">
+        <h4>Altitud</h4>
+        <p>Al ganar altura baja la presión atmosférica y el aire frena menos al proyectil. Una solución calculada a nivel del mar no sirve en montaña, y REX lo corrige.</p>
+        <span class="unit">m · ft</span>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">El método</p>
+      <h2>Del dato de campo a la solución de tiro</h2>
+      <p>Cada variable se introduce una vez y se usa en todos los cálculos que dependen de ella. Nada se estima a ojo ni se saca de una tabla genérica.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="card-icon">1</div>
+        <h3>Introduce el cartucho</h3>
+        <p>Velocidad en boca, coeficiente balístico y largo de cañón: los datos de tu arma y tu munición.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">2</div>
+        <h3>Introduce el ambiente</h3>
+        <p>Temperatura, humedad, altitud y viento en el momento y el lugar del disparo.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">3</div>
+        <h3>Lee la solución</h3>
+        <p>Caída y corrección de viento para cada distancia, con el spin y la estabilización ya contemplados.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>¿Quieres verlo en funcionamiento?</h2>
+    <p>En la página de pantallas tienes una muestra de la interfaz de la app.</p>
+    <a class="btn" href="pantallas.html">Ver las pantallas</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html">
+          <span class="brand-mark">REX</span>
+          <span class="brand-text">Balística de precisión<small>Calculadora Balística REX</small></span>
+        </a>
+        <p>Cálculo balístico y físico para tiradores de precisión.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="descripcion.html">Descripción</a></li>
+        <li><a href="pantallas.html">Pantallas</a></li>
+        <li><a href="descarga.html">Descarga</a></li>
+        <li><a href="faq.html">Preguntas frecuentes</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+    <div class="legal">© 2025 Calculadora Balística REX. Uso deportivo y de precisión. Respeta siempre la normativa de tu país sobre armas y munición.</div>
+  </div>
+</footer>
+
+<script src="nav.js"></script>
+</body>
+</html>
