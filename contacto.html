@@ -39,7 +39,7 @@
     </div>
 
     <div class="contact-grid">
-      <form class="card" action="#" method="post" onsubmit="return false">
+      <form class="card" action="https://formsubmit.co/rexcalbal@gmail.com" method="POST">
         <div class="form-row">
           <div class="field">
             <label for="nombre">Nombre</label>
@@ -61,6 +61,10 @@
           </select>
         </div>
         <div class="field">
+          <input type="hidden" name="_subject" value="Contacto web REX">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
           <label for="mensaje">Mensaje</label>
           <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos con detalle. Si es un problema, indica los datos que introdujiste y el resultado obtenido." required></textarea>
         </div>
@@ -70,7 +74,7 @@
         </label>
         <button class="btn" type="submit">Enviar mensaje</button>
         <p class="note" style="margin-top:18px">
-          <strong>Formulario de muestra.</strong> Todavía no está conectado a un buzón: dime tu correo de contacto y lo activo.
+          El mensaje llega a <strong>rexcalbal@gmail.com</strong>. La primera vez, el servicio de envío pedirá confirmar la dirección desde ese mismo correo.
         </p>
       </form>
 
@@ -79,7 +83,7 @@
         <ul class="info-list">
           <li>
             <strong>Correo</strong>
-            <span>[correo de contacto]</span>
+            <a href="mailto:rexcalbal@gmail.com">rexcalbal@gmail.com</a>
           </li>
           <li>
             <strong>Soporte técnico</strong>
