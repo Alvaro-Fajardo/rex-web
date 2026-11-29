@@ -139,7 +139,7 @@ section{padding:76px 0}
   background:#0d0d0d;padding:10px;
   box-shadow:0 24px 60px rgba(0,0,0,.14);
 }
-.phone img{border-radius:18px}
+.phone img{display:block;width:100%;height:auto;border-radius:18px}
 
 /* ---------- Cards ---------- */
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
