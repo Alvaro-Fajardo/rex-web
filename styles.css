@@ -173,15 +173,28 @@ section{padding:76px 0}
 }
 
 /* ---------- Screens / gallery ---------- */
-.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;align-items:start}
 .shot{
   border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
-  background:#fff;
+  background:#fff;display:flex;flex-direction:column;
+  transition:border-color .18s ease, box-shadow .18s ease, transform .18s ease;
 }
-.shot img{width:100%;background:#0d0d0d}
-.shot figcaption{padding:16px 20px;font-size:14.5px;color:var(--ink-soft)}
-.shot figcaption strong{display:block;color:var(--orange);font-size:15px;margin-bottom:2px}
-.shot-wide{grid-column:1 / -1}
+.shot:hover{border-color:#f4c48c;box-shadow:0 12px 30px rgba(245,130,11,.09);transform:translateY(-2px)}
+/* Marco tipo móvil: la captura se recorta a la parte superior */
+.shot-frame{
+  background:#0d0d0d;padding:10px 10px 0;
+  border-bottom:1px solid var(--line);
+}
+.shot-frame .screen{
+  position:relative;width:100%;aspect-ratio:9 / 16;
+  overflow:hidden;border-radius:12px 12px 0 0;background:#000;
+}
+.shot-frame img{
+  position:absolute;top:0;left:0;width:100%;height:auto;display:block;
+}
+.shot figcaption{padding:14px 16px 16px;font-size:13.5px;line-height:1.5;color:var(--ink-soft)}
+.shot figcaption strong{display:block;color:var(--orange);font-size:14.5px;margin-bottom:3px}
+.shot-wide{grid-column:auto}
 
 /* ---------- Download ---------- */
 .dl-box{
@@ -256,6 +269,7 @@ section{padding:76px 0}
 
 /* ---------- Responsive ---------- */
 @media (max-width:900px){
+  .gallery{grid-template-columns:repeat(2,1fr)}
   .hero-grid,.dl-box,.contact-grid{grid-template-columns:1fr}
   .cards,.vars{grid-template-columns:repeat(2,1fr)}
   .nav{grid-template-columns:1fr auto;min-height:72px}
@@ -277,7 +291,9 @@ section{padding:76px 0}
 @media (max-width:620px){
   body{font-size:16px}
   section{padding:56px 0}
-  .cards,.vars,.gallery,.form-row{grid-template-columns:1fr}
+  .cards,.vars,.form-row{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,1fr);gap:16px}
+  .shot-frame{padding:7px 7px 0}
   .hero{padding:52px 0 44px}
   .hero-meta{gap:18px}
   .dl-box{padding:24px}
