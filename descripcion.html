@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Descripción — Calculadora Balística REX</title>
-<meta name="description" content="Los dieciséis datos que calcula la Calculadora Balística REX: caída del proyectil, velocidad en boca, spin, humedad, viento, temperatura, coeficiente balístico, largo de cañón, altitud, calibre, peso del proyectil, presión ambiente, altura del visor, valor del clic, modelo de arrastre y puesta a cero.">
+<meta name="description" content="Los diecinueve datos que calcula la Calculadora Balística REX: caída del proyectil, velocidad en boca, spin, humedad, viento, temperatura, coeficiente balístico, largo de cañón, altitud, calibre, peso del proyectil, presión ambiente, altura del visor, valor del clic, modelo de arrastre, puesta a cero, latitud, azimut de tiro y ángulo de inclinación.">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -35,7 +35,7 @@
     <div class="section-head">
       <p class="eyebrow">Descripción</p>
       <h1>Cómo calcula REX</h1>
-      <p class="lead">Un disparo de precisión depende de dieciséis factores que actúan a la vez. REX los toma todos en cuenta y los resuelve juntos, para que la solución de tiro corresponda a tu arma, tu munición y el ambiente del momento.</p>
+      <p class="lead">Un disparo de precisión depende de diecinueve factores que actúan a la vez. REX los toma todos en cuenta y los resuelve juntos, para que la solución de tiro corresponda a tu arma, tu munición y el ambiente del momento.</p>
     </div>
 
     <div class="vars">
@@ -134,6 +134,24 @@
         <h4>Puesta a cero</h4>
         <p>La distancia a la que el arma está centrada. Es el origen de todo: cada corrección se mide a partir de ese punto.</p>
         <span class="unit">m · yd</span>
+      </article>
+
+      <article class="var">
+        <h4>Latitud</h4>
+        <p>La latitud del lugar (norte o sur) entra en el cálculo de la rotación terrestre: junto al azimut, define el efecto Coriolis y el de Eötvös sobre el proyectil.</p>
+        <span class="unit">° N/S</span>
+      </article>
+
+      <article class="var">
+        <h4>Azimut de tiro</h4>
+        <p>La dirección cardinal hacia la que disparas, en grados. Es la otra mitad del Coriolis: el mismo tiro desvía distinto hacia el norte que hacia el este.</p>
+        <span class="unit">grados</span>
+      </article>
+
+      <article class="var">
+        <h4>Ángulo de inclinación</h4>
+        <p>El ángulo vertical, hacia arriba o hacia abajo, respecto a la horizontal. La gravedad solo actúa sobre la distancia horizontal real, y REX lo corrige.</p>
+        <span class="unit">grados · cosine</span>
       </article>
 
     </div>
